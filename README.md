@@ -1,6 +1,8 @@
-# YourProjectName
+# Zeldalus Web
 
-A [libGDX](https://libgdx.com/) project generated with [gdx-liftoff](https://github.com/libgdx/gdx-liftoff).
+A [libGDX](https://libgdx.com/) project generated with [gdx-liftoff](https://github.com/libgdx/gdx-liftoff), it is an updated version of my previous project [Zeldalus](https://github.com/labasse/zeldalus). 
+
+This one uses GWT and is deployed on my [github pages](https://labasse.github.io/ZeldalusWeb/).
 
 This project was generated with a template including simple application launchers and an `ApplicationAdapter` extension that draws libGDX logo.
 
